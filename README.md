@@ -1,4 +1,4 @@
-## Hi there👋, I am Thejas Bharadwaj
+## Hi there👋, I am Thejas Venkatesh Bharadwaj
 
 
 <!--
